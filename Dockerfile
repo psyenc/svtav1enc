@@ -1,5 +1,5 @@
 # Base Image
-FROM psyenc/svtav1enc:hdr
+FROM psyenc/svtav1enc:essential
 
 # 1. Setup home directory
 WORKDIR /bot
